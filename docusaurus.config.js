@@ -10,20 +10,21 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  url: 'https://a94124.github.io',
+  url : 'https://a94124.github.io',
   baseUrl: '/dokku/',
-  organizationName: 'a94124',
+  organizationName : 'a94124',
   projectName: 'dokku',
   trailingSlash: false,
-
   title: 'My Site',
   tagline: 'Dinosaurs are cool',
   favicon: 'img/favicon.ico',
 
-  // Keep the rest of your configuration here
+  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
+  future: {
+    v4: true, // Improve compatibility with the upcoming Docusaurus v4
+  },
 
-//teste comentario
-
+//teste
 
   onBrokenLinks: 'throw',
 
